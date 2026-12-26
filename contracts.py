@@ -1,0 +1,1 @@
+def create_contract(deal_id):    pass

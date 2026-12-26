@@ -1,0 +1,1 @@
+def create_deal(client_id):    pass
